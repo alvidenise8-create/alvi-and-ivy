@@ -1,101 +1,243 @@
-<section style="text-align:center;padding:30px;background:#ffe4ec;border-radius:20px;margin:20px;">
-  <h2>🎵 Our Song</h2>
-  <p>A little music for Alvi & Ivy ♡</p>
-  <iframe
-    width="100%"
-    height="180"
-    src="https://www.youtube.com/embed/MVrPhW8933U"
-    title="Our Song"
-    frameborder="0"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-    allowfullscreen>
-  </iframe>
-</section>
-<section style="text-align:center;padding:30px;background:#ffe4ec;border-radius:20px;margin:20px;">
-  <h2>🎵 Our Song</h2>
-  <p>A little music for Alvi & Ivy ♡</p>
-  <iframe
-    width="100%"
-    height="180"
-    src="https://www.youtube.com/embed/MVrPhW8933U"
-    title="Our Song"
-    frameborder="0"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-    allowfullscreen>
-  </iframe>
-</section>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Alvi & Ivy ♡</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#fff5f7;color:#713849;font-family:Georgia,serif;text-align:center}
-header{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:25px;background:linear-gradient(145deg,#ffe0e9,#fff5f7,#ffd6e1)}
-.tag{font:12px Arial;letter-spacing:4px;color:#ad526e}
-h1{font-size:clamp(55px,12vw,90px);font-weight:normal;color:#b83259;margin:25px 0}
-h1 span{color:#e88ba5}
-.sub{font-size:19px;font-style:italic}
-.btn{display:inline-block;margin-top:30px;padding:14px 25px;border:1px solid #c65b7c;border-radius:30px;text-decoration:none;color:#a83255;font:12px Arial;letter-spacing:2px}
-section{padding:75px 20px;max-width:750px;margin:auto}
-h2{font-size:38px;font-weight:normal;color:#b83259}
-p{font-size:18px;line-height:1.8}
-.heart{color:#d94c72;font-size:27px;margin:25px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.card{background:white;padding:25px 10px;border-radius:18px;border:1px solid #f3cbd6}
-.card div{font-size:30px}
-.card h3{font-weight:normal}
-.card p{font:13px Arial;color:#956a78}
-.note{background:#ffe7ee;padding:30px;border-radius:22px;margin-top:25px}
-button{background:#b83259;color:white;border:0;padding:14px 22px;border-radius:25px;cursor:pointer}
-footer{background:#f9dce5;padding:35px;font-size:14px}
-@media(max-width:550px){.cards{grid-template-columns:1fr}}
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #fff5f7;
+  color: #713849;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+
+header {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: linear-gradient(145deg,#ffe0e9,#fff5f7,#ffd6e1);
+}
+
+.tag {
+  font: 12px Arial;
+  letter-spacing: 4px;
+  color: #ad526e;
+}
+
+h1 {
+  font-size: clamp(55px,12vw,90px);
+  font-weight: normal;
+  color: #b83259;
+  margin: 25px 0;
+}
+
+h1 span { color: #e88ba5; }
+
+.sub {
+  font-size: 19px;
+  font-style: italic;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 25px;
+  border: 1px solid #c65b7c;
+  border-radius: 30px;
+  text-decoration: none;
+  color: #a83255;
+  font: 12px Arial;
+  letter-spacing: 2px;
+}
+
+section {
+  padding: 65px 20px;
+  max-width: 750px;
+  margin: auto;
+}
+
+h2 {
+  font-size: 34px;
+  font-weight: normal;
+  color: #b83259;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.heart {
+  color: #d94c72;
+  font-size: 27px;
+  margin: 25px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 12px;
+}
+
+.card {
+  background: white;
+  padding: 12px;
+  border-radius: 18px;
+  border: 1px solid #f3cbd6;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.card h3 { font-weight: normal; }
+
+.note {
+  background: #ffe7ee;
+  padding: 30px;
+  border-radius: 22px;
+  margin-top: 25px;
+}
+
+button {
+  background: #b83259;
+  color: white;
+  border: 0;
+  padding: 14px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.music {
+  background: #ffe4ec;
+  border-radius: 20px;
+  padding: 25px;
+}
+
+iframe {
+  width: 100%;
+  max-width: 500px;
+  border: 0;
+  border-radius: 12px;
+}
+
+footer {
+  background: #f9dce5;
+  padding: 35px;
+  font-size: 14px;
+}
+
+@media(max-width:550px) {
+  .cards { grid-template-columns: 1fr; }
+}
 </style>
 </head>
+
 <body>
 
 <header>
-<div class="tag">A LITTLE CORNER OF THE INTERNET</div>
-<h1>Alvi <span>&</span> Ivy ♡</h1>
-<p class="sub">our own little world.</p>
-<a class="btn" href="#story">ENTER OUR WORLD ♡</a>
+  <div class="tag">A LITTLE CORNER OF THE INTERNET</div>
+  <h1>Alvi <span>&</span> Ivy ♡</h1>
+  <p class="sub">our own little world.</p>
+  <a class="btn" href="#story">ENTER OUR WORLD ♡</a>
 </header>
 
 <section id="story">
-<div class="tag">CHAPTER ONE</div>
-<h2>Our Little Story</h2>
-<p>Two names, countless memories, little conversations, silly laughs, and moments worth keeping forever.</p>
-<div class="heart">♡ ♡ ♡</div>
-<p>Welcome to our little place on the internet. A place made with love, just for Alvi and Ivy.</p>
+  <div class="tag">CHAPTER ONE</div>
+  <h2>Our Little Story</h2>
+  <p>Two names, countless memories, little conversations, silly laughs, and moments worth keeping forever.</p>
+  <div class="heart">♡ ♡ ♡</div>
+  <p>Welcome to our little place on the internet. A place made with love, just for Alvi and Ivy.</p>
+</section>
+
+<section class="music">
+  <div class="tag">PRESS PLAY ♡</div>
+  <h2>Our Song 🎵</h2>
+  <p>A little music for Alvi & Ivy.</p>
+  <iframe
+    height="180"
+    src="https://www.youtube.com/embed/MVrPhW8933U"
+    title="Our Song"
+    allowfullscreen>
+  </iframe>
 </section>
 
 <section style="background:#fff0f4;border-radius:25px">
-<div class="tag">THE LITTLE THINGS</div>
-<h2>Our Memories</h2>
-<div class="cards">
-<div class="card"><div>☁️</div><h3>Conversations</h3><p>Talks that make time fly.</p></div>
-<div class="card"><div>🌷</div><h3>Sweet Moments</h3><p>Little things worth remembering.</p></div>
-<div class="card"><div>✨</div><h3>Inside Jokes</h3><p>Only we understand.</p></div>
-</div>
+  <div class="tag">THE LITTLE THINGS</div>
+  <h2>Our Memories 📸</h2>
+  <p>Every picture holds a little memory.</p>
+
+  <div class="cards">
+    <div class="card">
+      <img src="photos/photo1.jpg" alt="Our memory 1">
+      <h3>Memory One ♡</h3>
+    </div>
+    <div class="card">
+      <img src="photos/photo2.jpg" alt="Our memory 2">
+      <h3>Memory Two ♡</h3>
+    </div>
+    <div class="card">
+      <img src="photos/photo3.jpg" alt="Our memory 3">
+      <h3>Memory Three ♡</h3>
+    </div>
+    <div class="card">
+      <img src="photos/photo4.jpg" alt="Our memory 4">
+      <h3>Memory Four ♡</h3>
+    </div>
+  </div>
 </section>
 
 <section>
-<div class="tag">A LITTLE MESSAGE</div>
-<h2>Dear Ivy ♡</h2>
-<div class="note">
-<p>Thank you for being part of my story. May we always find reasons to smile, laugh, and appreciate the little things.</p>
-<p>Here's to more beautiful memories and moments together.</p>
-<p style="color:#b83259">With love, Alvi ♡</p>
-<button onclick="document.getElementById('extra').style.display='block'">OPEN A SURPRISE ♡</button>
-<p id="extra" style="display:none">You are a special part of this little world. Never forget that. ♡</p>
-</div>
+  <div class="tag">A LITTLE MESSAGE</div>
+  <h2>Dear Ivy ♡</h2>
+
+  <div class="note">
+    <p>Thank you for being part of my story. May we always find reasons to smile, laugh, and appreciate the little things.</p>
+    <p>Here's to more beautiful memories and moments together.</p>
+    <p style="color:#b83259">With love, Alvi ♡</p>
+
+    <button onclick="document.getElementById('extra').style.display='block'">
+      OPEN A SURPRISE ♡
+    </button>
+
+    <p id="extra" style="display:none">
+      You are a special part of this little world. Never forget that. ♡
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="tag">JUST FOR US</div>
+  <h2>A Little Question 💗</h2>
+  <p>Will you keep making beautiful memories with me?</p>
+
+  <button onclick="document.getElementById('answer').innerHTML='YAY! More memories together! ♡'">
+    YES! ♡
+  </button>
+
+  <button onclick="document.getElementById('answer').innerHTML='I hope we do! 🌷'">
+    OF COURSE!
+  </button>
+
+  <p id="answer"></p>
 </section>
 
 <footer>
-Made with ♥ for Alvi & Ivy
-<p style="font-size:12px">OUR OWN LITTLE WORLD · ALWAYS ♡</p>
+  Made with ♥ for Alvi & Ivy
+  <p style="font-size:12px">OUR OWN LITTLE WORLD · ALWAYS ♡</p>
 </footer>
 
 </body>
